@@ -1,0 +1,35 @@
+.site-footer {
+  width: 100%;
+  padding: 120px 20px 60px 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  position: relative;
+  z-index: 1;
+}
+
+.footer-content {
+  text-align: center;
+}
+
+.footer-text {
+  font-size: 15px;
+  color: var(--color-gray);
+  font-weight: 400;
+}
+
+.footer-accent {
+  color: var(--color-accent-orange);
+  font-weight: 500;
+  transition: color 0.2s ease;
+}
+
+.footer-accent:hover {
+  text-decoration: underline;
+}
+
+@media (max-width: 809.98px) {
+  .site-footer {
+    padding: 60px 20px 40px 20px;
+  }
+}

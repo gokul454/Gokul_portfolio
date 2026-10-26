@@ -1,0 +1,98 @@
+.home-sections {
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+  width: 100%;
+}
+
+.content-section {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+  padding-top: 120px;
+}
+
+.section-header {
+  display: flex;
+  flex-direction: column;
+}
+
+.section-title {
+  font-size: 90px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--color-white);
+  text-transform: uppercase;
+}
+
+.title-muted {
+  color: var(--color-soft-gray);
+  display: block;
+}
+
+.section-list {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  width: 100%;
+}
+
+.tools-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 10px;
+  width: 100%;
+}
+
+.contact-wrapper {
+  width: 100%;
+}
+
+/* ========================================================
+   HomePage Breakpoint Adaptations
+   ======================================================== */
+
+/* 1. Desktop (>= 1440px) */
+@media (min-width: 1440px) {
+  .section-title {
+    font-size: 90px;
+  }
+  .content-section {
+    padding-top: 120px;
+  }
+}
+
+/* 2. Desktop Small (1080px - 1439.98px) */
+@media (min-width: 1080px) and (max-width: 1439.98px) {
+  .section-title {
+    font-size: 90px;
+  }
+  .content-section {
+    padding-top: 120px;
+  }
+}
+
+/* 3. Tablet (810px - 1079.98px) */
+@media (min-width: 810px) and (max-width: 1079.98px) {
+  .section-title {
+    font-size: 74px;
+  }
+  .content-section {
+    padding-top: 90px;
+  }
+}
+
+/* 4. Phone (< 810px) */
+@media (max-width: 809.98px) {
+  .section-title {
+    font-size: 42px;
+  }
+  .content-section {
+    padding-top: 80px;
+  }
+  .tools-grid {
+    grid-template-columns: 1fr;
+  }
+}

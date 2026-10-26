@@ -1,0 +1,63 @@
+.tool-card {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  padding: 16px;
+  border-radius: 12px;
+  background: transparent;
+  transition: var(--transition-spring);
+  text-decoration: none;
+  border: 1px solid rgba(255, 255, 255, 0.04);
+}
+
+.tool-card:hover {
+  background: var(--color-card-hover);
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateY(-2px);
+}
+
+.tool-icon-frame {
+  width: 52px;
+  height: 52px;
+  border-radius: 12px;
+  overflow: hidden;
+  flex-shrink: 0;
+  background: rgba(255, 255, 255, 0.04);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 6px;
+  border: 1px solid rgba(255, 255, 255, 0.06);
+}
+
+.tool-vector-icon {
+  width: 34px;
+  height: 34px;
+  display: block;
+}
+
+.tool-icon-img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+}
+
+.tool-content {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+
+.tool-title {
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--color-white);
+  line-height: 1.2;
+}
+
+.tool-desc {
+  font-size: 13px;
+  color: var(--color-gray);
+  line-height: 1.35;
+}

@@ -1,0 +1,121 @@
+.contact-form {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+  width: 100%;
+}
+
+.form-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 20px;
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.form-label {
+  font-size: 13px;
+  font-weight: 500;
+  color: var(--color-gray);
+  text-transform: capitalize;
+}
+
+.form-input,
+.form-select,
+.form-textarea {
+  width: 100%;
+  padding: 12px 16px;
+  border-radius: 8px;
+  background: var(--color-soft-gray);
+  border: 1px solid transparent;
+  color: var(--color-white);
+  font-size: 15px;
+  font-family: inherit;
+  transition: var(--transition-smooth);
+}
+
+.form-input::placeholder,
+.form-textarea::placeholder {
+  color: rgba(153, 143, 143, 0.6);
+}
+
+.form-input:focus,
+.form-select:focus,
+.form-textarea:focus {
+  border-color: var(--color-accent-orange);
+  background: rgba(182, 180, 189, 0.25);
+  box-shadow: 0 0 0 2px rgba(244, 108, 56, 0.2);
+}
+
+.form-select {
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=UTF-8,%3csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23998F8F' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3e%3cpolyline points='6 9 12 15 18 9'%3e%3c/polyline%3e%3c/svg%3e");
+  background-repeat: no-repeat;
+  background-position: right 14px center;
+  background-size: 16px;
+  cursor: pointer;
+}
+
+.form-select option {
+  background: var(--color-black);
+  color: var(--color-white);
+}
+
+.form-textarea {
+  resize: vertical;
+  min-height: 110px;
+}
+
+.form-submit-btn {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 44px;
+  border-radius: 8px;
+  background: var(--color-accent-orange);
+  color: var(--color-white);
+  font-size: 15px;
+  font-weight: 600;
+  font-family: var(--font-family-ui);
+  transition: var(--transition-spring);
+  width: 100%;
+  cursor: pointer;
+}
+
+.form-submit-btn:hover:not(:disabled) {
+  background: #de6231;
+  transform: translateY(-2px);
+}
+
+.form-submit-btn.success {
+  background: #22c55e;
+}
+
+.form-submit-btn.error {
+  background: #ef4444;
+}
+
+.btn-spinner {
+  width: 20px;
+  height: 20px;
+  border-radius: 50%;
+  border: 2px solid rgba(255, 255, 255, 0.3);
+  border-top-color: var(--color-white);
+  animation: spin 0.8s linear infinite;
+}
+
+@keyframes spin {
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@media (max-width: 809.98px) {
+  .form-row {
+    grid-template-columns: 1fr;
+  }
+}

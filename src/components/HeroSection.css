@@ -1,0 +1,223 @@
+.hero-section {
+  display: flex;
+  flex-direction: column;
+  gap: 60px;
+  width: 100%;
+}
+
+.hero-header {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.hero-title {
+  font-size: 110px;
+  font-weight: 700;
+  line-height: 1;
+  letter-spacing: -0.02em;
+  color: var(--color-white);
+  text-transform: uppercase;
+}
+
+.hero-title-muted {
+  color: var(--color-soft-gray);
+}
+
+.hero-description {
+  font-size: 16px;
+  color: var(--color-gray);
+  line-height: 1.6;
+  max-width: 600px;
+}
+
+/* Stats */
+.hero-stats {
+  display: flex;
+  align-items: center;
+  gap: 40px;
+  flex-wrap: wrap;
+}
+
+.stat-item {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.stat-number {
+  font-size: 70px;
+  font-weight: 600;
+  line-height: 1.2;
+  color: var(--color-white);
+  letter-spacing: -0.01em;
+}
+
+.stat-label {
+  display: flex;
+  flex-direction: column;
+  font-size: 14px;
+  font-weight: 400;
+  color: var(--color-gray);
+  line-height: 1.2;
+  text-transform: uppercase;
+}
+
+/* Featured Dual Cards */
+.hero-cards-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+  width: 100%;
+}
+
+.feature-card {
+  min-height: 250px;
+  border-radius: 12px;
+  padding: 32px 24px 20px 24px;
+  position: relative;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+  transition: var(--transition-spring);
+}
+
+.feature-card:hover {
+  transform: translateY(-4px);
+}
+
+.card-top-icon {
+  position: relative;
+  z-index: 2;
+}
+
+.card-bg-waves {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  pointer-events: none;
+  z-index: 1;
+  overflow: hidden;
+}
+
+.card-bg-waves svg {
+  width: 100%;
+  height: 100%;
+}
+
+.card-content-area {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 16px;
+  margin-bottom: 12px;
+}
+
+.card-title {
+  font-size: 20px;
+  font-weight: 600;
+  line-height: 1.2;
+  letter-spacing: -0.01em;
+  text-transform: uppercase;
+}
+
+.card-tagline {
+  font-size: 13px;
+  line-height: 1.45;
+  opacity: 0.9;
+}
+
+.card-bottom {
+  position: relative;
+  z-index: 2;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+/* Orange Card */
+.orange-card {
+  background: var(--color-accent-orange);
+  color: var(--color-white);
+}
+
+.orange-card .card-title {
+  color: var(--color-white);
+}
+
+.orange-card .card-tagline {
+  color: rgba(255, 255, 255, 0.85);
+}
+
+/* Lime Green Card */
+.green-card {
+  background: var(--color-accent-green);
+  color: var(--color-black);
+}
+
+.green-card .card-title {
+  color: var(--color-black);
+}
+
+.green-card .card-tagline {
+  color: rgba(21, 19, 18, 0.85);
+}
+
+/* ========================================================
+   Hero Breakpoint Adaptations
+   ======================================================== */
+
+@media (min-width: 1440px) {
+  .hero-title {
+    font-size: 110px;
+  }
+}
+
+@media (min-width: 1080px) and (max-width: 1439.98px) {
+  .hero-title {
+    font-size: 94px;
+  }
+}
+
+@media (min-width: 810px) and (max-width: 1079.98px) {
+  .hero-title {
+    font-size: 86px;
+  }
+  .hero-stats {
+    gap: 32px;
+  }
+  .stat-number {
+    font-size: 60px;
+  }
+  .hero-cards-row {
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+}
+
+@media (max-width: 809.98px) {
+  .hero-title {
+    font-size: 52px;
+  }
+  .hero-stats {
+    gap: 26px;
+  }
+  .stat-number {
+    font-size: 48px;
+  }
+  .stat-label {
+    font-size: 13px;
+  }
+  .hero-cards-row {
+    grid-template-columns: 1fr;
+    gap: 20px;
+  }
+  .card-title {
+    font-size: 18px;
+  }
+}

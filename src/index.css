@@ -1,0 +1,194 @@
+:root {
+  /* Colors */
+  --color-bg: #151312;
+  --color-black: #111111;
+  --color-white: #ffffff;
+  --color-gray: #998f8f;
+  --color-dark-gray: #6a6b6e;
+  --color-soft-gray: rgba(182, 180, 189, 0.2);
+  --color-card-bg: rgba(255, 255, 255, 0);
+  --color-card-hover: rgba(255, 255, 255, 0.03);
+  --color-accent-orange: #f46c38;
+  --color-accent-green: #c5ff41;
+  --color-cream: #faf7f3;
+
+  /* Typography */
+  --font-family-base: 'Poppins', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+  --font-family-ui: 'Inter', sans-serif;
+
+  /* Transitions */
+  --transition-spring: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+  --transition-smooth: all 0.3s ease;
+}
+
+*, *::before, *::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+html {
+  scroll-behavior: smooth;
+  color-scheme: dark;
+}
+
+body {
+  background-color: var(--color-bg);
+  color: var(--color-white);
+  font-family: var(--font-family-base);
+  font-size: 16px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  overflow-x: hidden;
+  min-height: 100vh;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button {
+  background: none;
+  border: none;
+  font: inherit;
+  cursor: pointer;
+  outline: none;
+}
+
+input, textarea, select {
+  font-family: inherit;
+  outline: none;
+}
+
+/* Base Headings */
+h1, h2, h3, h4, h5, h6 {
+  font-family: var(--font-family-base);
+  font-weight: 700;
+  line-height: 1.05;
+  color: var(--color-white);
+}
+
+.text-muted {
+  color: var(--color-soft-gray);
+}
+
+.text-gray {
+  color: var(--color-gray);
+}
+
+.text-orange {
+  color: var(--color-accent-orange);
+}
+
+/* ========================================================
+   BREAKPOINT SYSTEM (Exact Framer Specs)
+   1. Desktop: >= 1440px
+   2. Desktop (Small): 1080px - 1439.98px
+   3. Tablet: 810px - 1079.98px
+   4. Phone: < 810px
+   ======================================================== */
+
+.page-container {
+  width: 100%;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+  padding-top: 160px;
+}
+
+.main-wrapper {
+  width: 100%;
+  max-width: 1140px;
+  padding: 0 40px;
+  display: flex;
+  flex-direction: row;
+  align-items: flex-start;
+  gap: 100px;
+  position: relative;
+}
+
+.left-sidebar {
+  width: 344px;
+  flex-shrink: 0;
+  position: sticky;
+  top: 40px;
+  display: flex;
+  flex-direction: column;
+  gap: 40px;
+}
+
+.right-content {
+  flex: 1;
+  min-width: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 0;
+}
+
+/* 1. Desktop (>= 1440px) */
+@media (min-width: 1440px) {
+  .page-container {
+    padding-top: 160px;
+  }
+  .main-wrapper {
+    gap: 100px;
+    padding: 0 40px;
+  }
+}
+
+/* 2. Desktop Small (1080px - 1439.98px) */
+@media (min-width: 1080px) and (max-width: 1439.98px) {
+  .page-container {
+    padding-top: 160px;
+  }
+  .main-wrapper {
+    gap: 50px;
+    padding: 0 40px;
+  }
+  .right-content {
+    max-width: 606px;
+  }
+}
+
+/* 3. Tablet (810px - 1079.98px) */
+@media (min-width: 810px) and (max-width: 1079.98px) {
+  .page-container {
+    padding-top: 120px;
+  }
+  .main-wrapper {
+    flex-direction: column;
+    max-width: 810px;
+    gap: 40px;
+    padding: 0 30px;
+  }
+  .left-sidebar {
+    width: 100%;
+    position: static;
+  }
+  .right-content {
+    width: 100%;
+  }
+}
+
+/* 4. Phone (< 810px) */
+@media (max-width: 809.98px) {
+  .page-container {
+    padding-top: 100px;
+  }
+  .main-wrapper {
+    flex-direction: column;
+    gap: 40px;
+    padding: 0 20px;
+  }
+  .left-sidebar {
+    width: 100%;
+    position: static;
+  }
+  .right-content {
+    width: 100%;
+  }
+}
