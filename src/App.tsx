@@ -26,41 +26,42 @@ function AppLayout() {
   const isHomePage = pathname === '/';
 
   return (
-      <div className="page-container">
-        {/* Floating Capsule Navigation Bar */}
-        <NavBar />
+    <div className="page-container">
+      {/* Floating Capsule Navigation Bar */}
+      <NavBar />
 
-        {/* 2-Column Responsive Layout */}
-        <div className={`main-wrapper ${isHomePage ? 'home-page' : 'inner-page'}`}>
-          <aside className="left-sidebar">
-            <StickyProfile />
-          </aside>
+      {/* 2-Column Responsive Layout */}
+      <div className={`main-wrapper ${isHomePage ? 'home-page' : 'inner-page'}`}>
+        <aside className="left-sidebar">
+          <StickyProfile />
+        </aside>
 
-          <main className="right-content">
-            <Routes>
-              <Route path="/" element={<HomePage />} />
-              <Route path="/projects" element={<ProjectsPage />} />
-              <Route path="/experience" element={<ExperiencePage />} />
-              <Route path="/tools" element={<ToolsPage />} />
-              <Route path="/blog" element={<BlogPage />} />
-              <Route path="/blog/:slug" element={<BlogDetailPage />} />
-              <Route path="*" element={<NotFoundPage />} />
-            </Routes>
-          </main>
-        </div>
-
-        {/* Footer */}
-        <Footer />
-
-        {/* Ambient Audio & Soundscape Controls */}
-        {/* <AudioPlayer /> */}
+        <main className="right-content">
+          <Routes>
+            <Route path="/" element={<HomePage />} />
+            <Route path="/projects" element={<ProjectsPage />} />
+            <Route path="/experience" element={<ExperiencePage />} />
+            <Route path="/tools" element={<ToolsPage />} />
+            <Route path="/blog" element={<BlogPage />} />
+            <Route path="/blog/:slug" element={<BlogDetailPage />} />
+            <Route path="*" element={<NotFoundPage />} />
+          </Routes>
+        </main>
       </div>
+
+      {/* Footer */}
+      <Footer />
+
+      {/* Ambient Audio & Soundscape Controls */}
+      {/* <AudioPlayer /> */}
+    </div>
   );
 }
 
+
 export function App() {
   return (
-    <BrowserRouter>
+    <BrowserRouter basename={import.meta.env.BASE_URL}>
       <ScrollToTop />
       <AppLayout />
     </BrowserRouter>
@@ -68,3 +69,6 @@ export function App() {
 }
 
 export default App;
+
+
+
