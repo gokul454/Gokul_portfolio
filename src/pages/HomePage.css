@@ -15,7 +15,37 @@
 
 .section-header {
   display: flex;
-  flex-direction: column;
+  flex-direction: row;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.view-all-button {
+  flex: 0 0 auto;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: 36px;
+  padding: 8px 12px;
+  margin-bottom: 4px;
+  border: 1px solid rgba(255, 255, 255, 0.2);
+  border-radius: 6px;
+  color: var(--color-white);
+  background: transparent;
+  font-size: 13px;
+  font-weight: 600;
+  text-decoration: none;
+  transition: var(--transition-spring);
+}
+
+.view-all-button:hover,
+.view-all-button:focus-visible {
+  border-color: var(--color-accent-orange);
+  background: var(--color-accent-orange);
+  color: var(--color-white);
+  transform: translateY(-2px);
 }
 
 .section-title {
@@ -88,6 +118,15 @@
 @media (max-width: 809.98px) {
   .section-title {
     font-size: 42px;
+  }
+  .section-header {
+    align-items: flex-end;
+    gap: 12px;
+  }
+  .view-all-button {
+    min-height: 34px;
+    padding: 7px 10px;
+    font-size: 12px;
   }
   .content-section {
     padding-top: 80px;

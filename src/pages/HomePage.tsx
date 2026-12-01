@@ -1,4 +1,6 @@
 import React from 'react';
+import { Link } from 'react-router-dom';
+import { ArrowUpRight } from 'lucide-react';
 import { HeroSection } from '../components/HeroSection';
 import { ProjectCard } from '../components/ProjectCard';
 import { JobCard } from '../components/JobCard';
@@ -25,6 +27,9 @@ export const HomePage: React.FC = () => {
           <h2 className="section-title">
             RECENT <span className="title-muted">PROJECTS</span>
           </h2>
+          <Link to="/projects" className="view-all-button">
+            View all <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
         </div>
         <div className="section-list">
           {featuredProjects.map((project) => (
@@ -39,6 +44,9 @@ export const HomePage: React.FC = () => {
           <h2 className="section-title">
             WORK <span className="title-muted">EXPERIENCE</span>
           </h2>
+          <Link to="/experience" className="view-all-button">
+            View all <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
         </div>
         <div className="section-list">
           {featuredExperience.map((job) => (
@@ -53,6 +61,9 @@ export const HomePage: React.FC = () => {
           <h2 className="section-title">
             PREMIUM <span className="title-muted">TOOLS</span>
           </h2>
+          <Link to="/tools" className="view-all-button">
+            View all <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
         </div>
         <div className="tools-grid">
           {featuredTools.map((tool) => (
@@ -67,6 +78,9 @@ export const HomePage: React.FC = () => {
           <h2 className="section-title">
             DESIGN <span className="title-muted">THOUGHTS</span>
           </h2>
+          <Link to="/blog" className="view-all-button">
+            View all <ArrowUpRight size={15} aria-hidden="true" />
+          </Link>
         </div>
         <div className="section-list">
           {featuredBlog.map((article) => (

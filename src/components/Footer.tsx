@@ -6,7 +6,7 @@ export const Footer: React.FC = () => {
     <footer className="site-footer">
       <div className="footer-content">
         <p className="footer-text">
-          Made by <span className="footer-accent">Templyo</span> | Recreated with <span className="footer-accent">React + Vite</span>
+          Made by <span className="footer-accent">React + Vite</span> | Copyright &copy; {new Date().getFullYear()} <span className="footer-accent">gokulganga79@gmail.com</span>
         </p>
       </div>
     </footer>

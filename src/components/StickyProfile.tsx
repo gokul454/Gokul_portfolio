@@ -18,7 +18,7 @@ export const StickyProfile: React.FC<StickyProfileProps> = ({
   role = "SharePoint Developer · Frontend Engineer",
   location = "Calicut, Kerala, India",
   bio = "building responsive web applications and enterprise solutions using React, TypeScript, SPFx, and Microsoft 365.",
-  image = "https://bjldgpiepbrvbngrchvw.supabase.co/storage/v1/object/sign/avatar/bc37b225-33a0-452e-8012-b5732a55.png?token=eyJraWQiOiI1Y2NjNDJkMi0wZTYyLTRhYTItOWI2OS1mZjZiYWQxOGEzMmMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJhdmF0YXIvYmMzN2IyMjUtMzNhMC00NTJlLTgwMTItYjU3MzJhNTUucG5nIiwic2NvcGUiOiJkb3dubG9hZCIsImlhdCI6MTc5MTg3NjM0OCwiZXhwIjoxOTA3MTg3NjM0OH0.1xzeTskisy9Fen2LqF8oviRCP_-iRXzgeIgSUJhv6_wDtfQxjH13PNAm9jDygqzuf6joWZ06H4ofWyc-5XXYvw",
+  image = "https://bjldgpiepbrvbngrchvw.supabase.co/storage/v1/object/sign/avatar/Cinematic%20Monochrome%20Portrait%20on%20Orange%20(1).png?token=eyJraWQiOiI1Y2NjNDJkMi0wZTYyLTRhYTItOWI2OS1mZjZiYWQxOGEzMmMiLCJhbGciOiJIUzUxMiJ9.eyJ1cmwiOiJhdmF0YXIvQ2luZW1hdGljIE1vbm9jaHJvbWUgUG9ydHJhaXQgb24gT3JhbmdlICgxKS5wbmciLCJzY29wZSI6ImRvd25sb2FkIiwiaWF0IjoxNzk1Njg2OTg1LCJleHAiOjYxMTU2ODY5ODV9.RB_RHWA_j_Qn3qxF2HQKXoqU5e7dFjQwK3_EycReKe1VszqwdhiT7MkiQb0UV-zVr2de_jS-ww1ZOU38TH2vqQ",
   email = "mailto:gokulgangadhran79@gmail.com",
   github = "https://github.com/gokul454",
   linkedin = "https://www.linkedin.com/in/gokul-k-902176325/"
@@ -26,7 +26,7 @@ export const StickyProfile: React.FC<StickyProfileProps> = ({
   return (
     <aside className="profile-card" aria-label="Profile Card">
       {/* Top decorative SVG shape badge with GG initials */}
-      <div className="profile-shape-top">
+      {/* <div className="profile-shape-top">
         <svg viewBox="0 0 194 100" fill="none" xmlns="http://www.w3.org/2000/svg">
           <path
             d="M0 0C50 15 144 15 194 0V70C154 95 40 95 0 70V0Z"
@@ -34,7 +34,7 @@ export const StickyProfile: React.FC<StickyProfileProps> = ({
           />
         </svg>
         <span className="profile-badge-text">GG</span>
-      </div>
+      </div> */}
 
       <div className="profile-image-container">
         <img

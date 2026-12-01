@@ -160,10 +160,13 @@ h1, h2, h3, h4, h5, h6 {
     padding-top: 120px;
   }
   .main-wrapper {
-    flex-direction: column;
+    flex-direction: column-reverse;
     max-width: 810px;
     gap: 40px;
     padding: 0 30px;
+  }
+  .main-wrapper.home-page {
+    flex-direction: column;
   }
   .left-sidebar {
     width: 100%;
@@ -180,9 +183,12 @@ h1, h2, h3, h4, h5, h6 {
     padding-top: 100px;
   }
   .main-wrapper {
-    flex-direction: column;
+    flex-direction: column-reverse;
     gap: 40px;
     padding: 0 20px;
+  }
+  .main-wrapper.home-page {
+    flex-direction: column;
   }
   .left-sidebar {
     width: 100%;

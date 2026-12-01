@@ -10,7 +10,7 @@ import { ToolsPage } from './pages/ToolsPage';
 import { BlogPage } from './pages/BlogPage';
 import { BlogDetailPage } from './pages/BlogDetailPage';
 import { NotFoundPage } from './pages/NotFoundPage';
-import { AudioPlayer } from './components/AudioPlayer';
+// import { AudioPlayer } from './components/AudioPlayer';
 
 // Scroll to top on route change
 function ScrollToTop() {
@@ -21,16 +21,17 @@ function ScrollToTop() {
   return null;
 }
 
-export function App() {
+function AppLayout() {
+  const { pathname } = useLocation();
+  const isHomePage = pathname === '/';
+
   return (
-    <BrowserRouter>
-      <ScrollToTop />
       <div className="page-container">
         {/* Floating Capsule Navigation Bar */}
         <NavBar />
 
         {/* 2-Column Responsive Layout */}
-        <div className="main-wrapper">
+        <div className={`main-wrapper ${isHomePage ? 'home-page' : 'inner-page'}`}>
           <aside className="left-sidebar">
             <StickyProfile />
           </aside>
@@ -52,8 +53,16 @@ export function App() {
         <Footer />
 
         {/* Ambient Audio & Soundscape Controls */}
-        <AudioPlayer />
+        {/* <AudioPlayer /> */}
       </div>
+  );
+}
+
+export function App() {
+  return (
+    <BrowserRouter>
+      <ScrollToTop />
+      <AppLayout />
     </BrowserRouter>
   );
 }
